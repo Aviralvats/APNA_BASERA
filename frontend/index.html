@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Apna Basera</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>APNA BASERA</h1>
+    <p>Find your perfect home</p>
+
+    <h2>Add Property</h2>
+    <input id="title" placeholder="Property Name">
+    <input id="location" placeholder="Location">
+    <input id="price" type="number" placeholder="Price">
+    <input id="description" placeholder="Description">
+    <button onclick="addProperty()">Add Property</button>
+
+    <h2>Available Properties</h2>
+    <button onclick="getProperties()">Show Properties</button>
+    <div id="properties"></div>
+
+    <h2>Contact Owner</h2>
+    <input id="name" placeholder="Your Name">
+    <input id="email" type="email" placeholder="Your Email">
+    <input id="propertyId" placeholder="Property ID">
+    <button onclick="sendEnquiry()">Send Enquiry</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
